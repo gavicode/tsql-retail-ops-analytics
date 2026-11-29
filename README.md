@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.png" alt="tsql-retail-ops-analytics · Verde Terminal cover" width="100%" />
+</p>
+
 **🇺🇸 English** | [🇧🇷 Português](README.pt-BR.md)
 
 # 🗄️ tsql-retail-ops-analytics
