@@ -6,7 +6,7 @@
 
 # 🗄️ tsql-retail-ops-analytics: correções de SQL Server vindas da produção
 
-[![CI](https://github.com/gavicoding/tsql-retail-ops-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicoding/tsql-retail-ops-analytics/actions/workflows/ci.yml)
+[![CI](https://github.com/gavicode/tsql-retail-ops-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/tsql-retail-ops-analytics/actions/workflows/ci.yml)
 [![Dialeto: T-SQL](https://img.shields.io/badge/Dialeto-T--SQL%20(SQL%20Server)-CC2927.svg)](https://learn.microsoft.com/sql/t-sql/)
 [![Licença: Apache-2.0](https://img.shields.io/badge/licen%C3%A7a-Apache_2.0-green.svg)](LICENSE)
 

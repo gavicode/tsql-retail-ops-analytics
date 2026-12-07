@@ -6,7 +6,7 @@
 
 # 🗄️ tsql-retail-ops-analytics
 
-[![CI](https://github.com/gavicoding/tsql-retail-ops-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicoding/tsql-retail-ops-analytics/actions/workflows/ci.yml)
+[![CI](https://github.com/gavicode/tsql-retail-ops-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/gavicode/tsql-retail-ops-analytics/actions/workflows/ci.yml)
 [![Dialect: T-SQL](https://img.shields.io/badge/Dialect-T--SQL%20(SQL%20Server)-CC2927.svg)](https://learn.microsoft.com/sql/t-sql/)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-green.svg)](LICENSE)
 
